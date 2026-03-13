@@ -1,0 +1,10 @@
+{
+    "python.testing.pytestArgs": [
+        "."
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    // このワークスペースでデフォルトで使用するPythonインタープリターを指定します。
+    // これにより、デバッグやテスト実行時に常に仮想環境(venv)が使われるようになります。
+    "python.defaultInterpreterPath": "${workspaceFolder}/backend/venv/Scripts/python.exe"
+}

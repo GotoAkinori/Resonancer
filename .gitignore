@@ -1,0 +1,17 @@
+# Secrets
+###################
+# .env file contains secrets such as API keys and database credentials, so it is excluded from Git tracking.
+# Use .env.example as a template instead.
+**/.env
+
+# Python
+###################
+# Python virtual environment folder
+/backend/venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# local item
+*.local.*
